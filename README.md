@@ -1,0 +1,1 @@
+# CNN-ResNet50-Zero_shot
