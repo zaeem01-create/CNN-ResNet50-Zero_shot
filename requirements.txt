@@ -1,0 +1,12 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+tensorflow
+torch
+torchvision
+transformers
+accelerate
+sentencepiece
+safetensors
+Pillow
